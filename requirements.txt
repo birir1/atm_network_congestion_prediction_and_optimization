@@ -1,0 +1,55 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy
+
+# Deep Learning (Torch auto-selects correct CUDA for RTX A5000)
+torch
+torchvision
+torchaudio
+
+# Time-Series & Forecasting
+pytorch-forecasting
+pytorch-lightning
+statsmodels
+
+# Reinforcement Learning
+gymnasium
+gymnasium[classic-control]
+stable-baselines3
+sb3-contrib
+
+# Multi-Agent RL
+pettingzoo
+supersuit
+ray
+rllib
+
+# Network Analysis
+networkx
+
+# Data Engineering
+pyarrow
+fastparquet
+
+# Visualization
+plotly
+kaleido
+
+# Simulation & Optimization
+simpy
+cvxpy
+ortools
+
+# Notebook & Development
+jupyterlab
+ipykernel
+ipywidgets
+tqdm
+rich
+
+# Optional Networking / Tools
+pydantic
+requests

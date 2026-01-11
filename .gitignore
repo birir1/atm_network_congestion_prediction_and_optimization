@@ -1,0 +1,91 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===============================
+# Virtual environments
+# ===============================
+.env
+.venv
+venv/
+env/
+conda-env/
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+.notebook/
+
+# ===============================
+# Data (RAW / PROCESSED / EXTERNAL)
+# ===============================
+data/raw/
+data/processed/
+data/external/
+
+# Allow small metadata files if needed
+!data/**/README.md
+
+# ===============================
+# Models (trained weights are heavy)
+# ===============================
+models/saved_baselines/
+models/saved_lstm/
+models/saved_tft/
+models/saved_transformer/
+models/trained_rl_agents/
+
+# ===============================
+# Outputs / Results / Plots
+# ===============================
+outputs/ablation_results/
+outputs/metrics/
+outputs/plots/
+outputs/predictions/
+outputs/reports/
+
+# ===============================
+# Experiments & Profiling
+# ===============================
+experiments/**/logs/
+experiments/gpu_usage_profiles/
+
+# ===============================
+# LaTeX build artifacts
+# ===============================
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.toc
+paper/**/*.synctex.gz
+paper/**/*.bbl
+paper/**/*.blg
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Temporary files
+# ===============================
+tmp/
+.cache/
